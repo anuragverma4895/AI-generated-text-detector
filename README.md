@@ -26,7 +26,7 @@ A premium Chrome/Edge/Brave browser extension designed for researchers and write
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/anuragverma4895/AI-generated-text-detection.git
+git clone https://github.com/anuragverma4895/AI-generated-text-detector.git
 ```
 
 ### Step 2: Load in Your Browser
@@ -38,7 +38,7 @@ git clone https://github.com/anuragverma4895/AI-generated-text-detection.git
    - **Brave**: `brave://extensions/`
 2. Enable **Developer Mode** (toggle in the top-right corner)
 3. Click **"Load unpacked"**
-4. Select the cloned `AI-generated-text-detection` folder
+4. Select the cloned `AI-generated-text-detector` folder
 5. Done! The extension is now active on all webpages.
 
 #### Firefox
@@ -108,7 +108,7 @@ Text Input → Clean/Preprocess → Language Detection → Translation (if neede
 ## Project Structure
 
 ```
-AI-generated-text-detection/
+AI-generated-text-detector/
 ├── manifest.json           # Extension manifest (Manifest V3)
 ├── background.js           # Dedicated Service Worker (API API + Token Management)
 ├── .gitignore              # Clean repository rules
